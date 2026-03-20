@@ -51,7 +51,7 @@ Check `CONTRIBUTING.md` before opening a PR.
 
 ## Sources
 
-Data is pulled from trusted harm reduction sources including:
+Most data is pulled from trusted harm reduction sources including:
 - [[TripSit](https://tripsit.me/)](https://tripsit.me)
 - [[PubChem](https://pubchem.ncbi.nlm.nih.gov/)](https://pubchem.ncbi.nlm.nih.gov)
 - [[diyhrt.wiki](https://diyhrt.wiki/)](https://diyhrt.wiki)
