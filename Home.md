@@ -4,6 +4,8 @@ Witch Doctor is an open source harm reduction assistant powered by a retrieval-a
 
 No logs. Anonymous usage only. Built in the open so anyone can verify what it does and doesn't do.
 
+There will be no chat logs, all usage of this bot is exclusively anonymous. The Witch Doctor is built in the open so all users may verify what it does and doesn't do.
+
 ---
 
 ## Current Status
@@ -28,7 +30,7 @@ No logs. Anonymous usage only. Built in the open so anyone can verify what it do
 - DIY HRT
 - Overdose response
 
-**Later:**
+**Next Steps:**
 - Withdrawal
 - Body modification
 - Sexual health
