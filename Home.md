@@ -64,4 +64,4 @@ Scraping is done politely — rate limited, non-intrusive, respects robots.txt.
 
 People deserve access to accurate harm reduction information without shame or judgment. Witch Doctor exists to provide that — openly, honestly, and without an agenda.
 
-For technical details on how it works, see the [[Technical Reference]] page.
+For technical details on how it works, see the [[Wiki technical]] page.
