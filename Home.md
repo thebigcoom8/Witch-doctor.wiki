@@ -38,7 +38,7 @@ There will be no chat logs, all usage of this bot is exclusively anonymous. The 
 
 ## Contributing
 
-All contributions welcome. A few ways to help:
+All contributions are welcome. A few ways you can help in the development in The Witch Doctor:
 
 - **Prompt engineering** — refine and stress test the system prompt, write edge case tests, improve tone and handling for specific scenarios. If you have experience writing or testing AI system prompts — especially around harm reduction, crisis handling, or sensitive topics — we especially want to hear from you.
 - **Data** — help source, clean, or validate harm reduction data
